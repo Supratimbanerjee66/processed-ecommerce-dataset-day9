@@ -1,0 +1,101 @@
+Order_ID,Order_Date,Order_Year,Order_Month_Name,Order_Day,Order_Day_Of_Week,Is_Weekend,Customer_ID,Customer_Name,City,Region,Product_ID,Product,Category,Quantity,Unit_Price,Discount_Percent,Discount_Amount,Total_Sales,Revenue_Tier,Rating,Rating_Label,Payment_Method
+1059,2026-01-01,2026,January,1,Thursday,False,CUST015,Mehak Bhat,Chennai,South,PROD003,Cricket Bat,Sports,4,2499,15,1499.4,8496.6,High,4.2,Good,Credit Card
+1025,2026-01-02,2026,January,2,Friday,False,CUST020,Rohan Mehta,Chennai,South,PROD007,Football,Sports,5,799,0,0.0,3995.0,Medium,5.0,Excellent,UPI
+1046,2026-01-03,2026,January,3,Saturday,True,CUST006,Ananya Singh,Delhi,North,PROD019,The Alchemist,Books,4,499,15,299.4,1696.6,Medium,3.8,Average,Credit Card
+1098,2026-01-04,2026,January,4,Sunday,True,CUST024,Yusuf Dar,Bengaluru,South,PROD006,Electric Kettle,Home & Kitchen,4,1499,0,0.0,5996.0,High,4.2,Good,Net Banking
+1031,2026-01-04,2026,January,4,Sunday,True,CUST020,Rohan Mehta,Ahmedabad,West,PROD023,Yoga Mat,Sports,1,899,15,134.85,764.15,Low,4.1,Good,Credit Card
+1078,2026-01-05,2026,January,5,Monday,False,CUST014,Maryam Khan,Kolkata,East,PROD011,Machine Learning Basics,Books,1,999,10,99.9,899.1,Low,4.7,Excellent,UPI
+1053,2026-01-08,2026,January,8,Thursday,False,CUST006,Ananya Singh,Hyderabad,South,PROD016,Running Shoes,Sports,5,2799,5,699.75,13295.25,High,4.2,Good,Credit Card
+1007,2026-01-12,2026,January,12,Monday,False,CUST004,Alina Shah,Jaipur,North,PROD020,Water Bottle,Home & Kitchen,2,699,0,0.0,1398.0,Low,4.1,Good,Debit Card
+1032,2026-01-16,2026,January,16,Friday,False,CUST010,Ishita Gupta,Pune,West,PROD001,Atomic Habits,Books,2,599,10,119.8,1078.2,Low,4.5,Excellent,UPI
+1071,2026-01-16,2026,January,16,Friday,False,CUST002,Aditya Verma,Pune,West,PROD020,Water Bottle,Home & Kitchen,4,699,10,279.6,2516.4,Medium,4.5,Excellent,Net Banking
+1021,2026-01-18,2026,January,18,Sunday,True,CUST019,Reyansh Jain,Chandigarh,North,PROD023,Yoga Mat,Sports,1,899,10,89.9,809.1,Low,4.7,Excellent,Credit Card
+1006,2026-01-21,2026,January,21,Wednesday,False,CUST013,Manya Rao,Kochi,South,PROD019,The Alchemist,Books,1,499,10,49.9,449.1,Low,4.2,Good,Cash on Delivery
+1002,2026-01-24,2026,January,24,Saturday,True,CUST002,Aditya Verma,Jammu,North,PROD016,Running Shoes,Sports,1,2799,0,0.0,2799.0,Medium,4.1,Good,Cash on Delivery
+1096,2026-01-26,2026,January,26,Monday,False,CUST002,Aditya Verma,Kochi,South,PROD005,Dumbbell Set,Sports,5,1999,5,499.75,9495.25,High,4.2,Good,Credit Card
+1029,2026-01-28,2026,January,28,Wednesday,False,CUST022,Sara Ahmed,Hyderabad,South,PROD021,Wireless Headphones,Electronics,4,1499,5,299.8,5696.2,High,4.1,Good,Credit Card
+1018,2026-01-28,2026,January,28,Wednesday,False,CUST005,Aman Kumar,Srinagar,North,PROD020,Water Bottle,Home & Kitchen,2,699,15,209.7,1188.3,Low,4.2,Good,Cash on Delivery
+1085,2026-01-28,2026,January,28,Wednesday,False,CUST021,Sana Malik,Hyderabad,South,PROD002,Coffee Maker,Home & Kitchen,4,3499,10,1399.6,12596.4,High,4.3,Good,Net Banking
+1081,2026-01-30,2026,January,30,Friday,False,CUST019,Reyansh Jain,Kolkata,East,PROD006,Electric Kettle,Home & Kitchen,5,1499,15,1124.25,6370.75,High,4.0,Good,Debit Card
+1097,2026-02-02,2026,February,2,Monday,False,CUST007,Arjun Nair,Mumbai,West,PROD018,T-Shirt,Clothing,1,799,15,119.85,679.15,Low,3.5,Average,UPI
+1014,2026-02-05,2026,February,5,Thursday,False,CUST008,Dev Patel,Jaipur,North,PROD016,Running Shoes,Sports,3,2799,0,0.0,8397.0,High,4.6,Excellent,UPI
+1047,2026-02-07,2026,February,7,Saturday,True,CUST021,Sana Malik,Bengaluru,South,PROD022,Wireless Mouse,Electronics,5,899,15,674.25,3820.75,Medium,4.0,Good,UPI
+1064,2026-02-07,2026,February,7,Saturday,True,CUST005,Aman Kumar,Kochi,South,PROD001,Atomic Habits,Books,4,599,0,0.0,2396.0,Medium,3.5,Average,UPI
+1100,2026-02-08,2026,February,8,Sunday,True,CUST011,Kabir Ali,Pune,West,PROD004,Data Science Handbook,Books,5,899,0,0.0,4495.0,High,4.8,Excellent,Debit Card
+1055,2026-02-18,2026,February,18,Wednesday,False,CUST007,Arjun Nair,Chennai,South,PROD023,Yoga Mat,Sports,4,899,15,539.4,3056.6,Medium,3.5,Average,Net Banking
+1062,2026-02-20,2026,February,20,Friday,False,CUST011,Kabir Ali,Mumbai,West,PROD012,Mechanical Keyboard,Electronics,3,2499,0,0.0,7497.0,High,3.5,Average,UPI
+1089,2026-02-24,2026,February,24,Tuesday,False,CUST003,Aisha Mir,Srinagar,North,PROD011,Machine Learning Basics,Books,2,999,10,199.8,1798.2,Medium,4.2,Good,Debit Card
+1095,2026-02-25,2026,February,25,Wednesday,False,CUST014,Maryam Khan,Mumbai,West,PROD014,Power Bank,Electronics,2,1199,0,0.0,2398.0,Medium,4.6,Excellent,Debit Card
+1001,2026-02-27,2026,February,27,Friday,False,CUST011,Kabir Ali,Hyderabad,South,PROD021,Wireless Headphones,Electronics,3,1499,0,0.0,4497.0,High,3.8,Average,Cash on Delivery
+1024,2026-02-27,2026,February,27,Friday,False,CUST020,Rohan Mehta,Jaipur,North,PROD016,Running Shoes,Sports,1,2799,0,0.0,2799.0,Medium,4.3,Good,UPI
+1049,2026-03-02,2026,March,2,Monday,False,CUST010,Ishita Gupta,Mumbai,West,PROD016,Running Shoes,Sports,5,2799,0,0.0,13995.0,High,4.0,Good,Net Banking
+1079,2026-03-05,2026,March,5,Thursday,False,CUST002,Aditya Verma,Mumbai,West,PROD008,Hoodie,Clothing,1,1599,0,0.0,1599.0,Medium,3.5,Average,Cash on Delivery
+1016,2026-03-06,2026,March,6,Friday,False,CUST013,Manya Rao,Pune,West,PROD019,The Alchemist,Books,4,499,15,299.4,1696.6,Medium,3.5,Average,UPI
+1094,2026-03-06,2026,March,6,Friday,False,CUST022,Sara Ahmed,Mumbai,West,PROD013,Mixer Grinder,Home & Kitchen,3,2999,5,449.85,8547.15,High,3.8,Average,Credit Card
+1099,2026-03-06,2026,March,6,Friday,False,CUST009,Hiba Sheikh,Ahmedabad,West,PROD011,Machine Learning Basics,Books,2,999,0,0.0,1998.0,Medium,3.8,Average,UPI
+1038,2026-03-08,2026,March,8,Sunday,True,CUST002,Aditya Verma,Pune,West,PROD005,Dumbbell Set,Sports,5,1999,5,499.75,9495.25,High,5.0,Excellent,Debit Card
+1013,2026-03-09,2026,March,9,Monday,False,CUST014,Maryam Khan,Lucknow,North,PROD009,Jacket,Clothing,5,2499,15,1874.25,10620.75,High,4.8,Excellent,Net Banking
+1087,2026-03-10,2026,March,10,Tuesday,False,CUST023,Vivaan Kapoor,Kolkata,East,PROD001,Atomic Habits,Books,4,599,15,359.4,2036.6,Medium,4.1,Good,UPI
+1050,2026-03-10,2026,March,10,Tuesday,False,CUST010,Ishita Gupta,Srinagar,North,PROD018,T-Shirt,Clothing,4,799,0,0.0,3196.0,Medium,3.8,Average,Net Banking
+1010,2026-03-11,2026,March,11,Wednesday,False,CUST005,Aman Kumar,Kochi,South,PROD009,Jacket,Clothing,4,2499,10,999.6,8996.4,High,4.7,Excellent,Credit Card
+1052,2026-03-13,2026,March,13,Friday,False,CUST020,Rohan Mehta,Chandigarh,North,PROD012,Mechanical Keyboard,Electronics,4,2499,5,499.8,9496.2,High,4.2,Good,Debit Card
+1004,2026-03-13,2026,March,13,Friday,False,CUST011,Kabir Ali,Lucknow,North,PROD012,Mechanical Keyboard,Electronics,4,2499,5,499.8,9496.2,High,4.1,Good,Debit Card
+1030,2026-03-13,2026,March,13,Friday,False,CUST012,Karan Joshi,Bengaluru,South,PROD015,Python Programming,Books,4,749,0,0.0,2996.0,Medium,4.1,Good,UPI
+1041,2026-03-14,2026,March,14,Saturday,True,CUST010,Ishita Gupta,Delhi,North,PROD002,Coffee Maker,Home & Kitchen,2,3499,5,349.9,6648.1,High,4.6,Excellent,Cash on Delivery
+1017,2026-03-17,2026,March,17,Tuesday,False,CUST021,Sana Malik,Hyderabad,South,PROD003,Cricket Bat,Sports,3,2499,0,0.0,7497.0,High,4.0,Good,Net Banking
+1057,2026-03-21,2026,March,21,Saturday,True,CUST004,Alina Shah,Chennai,South,PROD002,Coffee Maker,Home & Kitchen,3,3499,15,1574.55,8922.45,High,4.5,Excellent,Debit Card
+1011,2026-03-22,2026,March,22,Sunday,True,CUST018,Rahul Das,Hyderabad,South,PROD002,Coffee Maker,Home & Kitchen,2,3499,0,0.0,6998.0,High,4.2,Good,UPI
+1069,2026-03-27,2026,March,27,Friday,False,CUST023,Vivaan Kapoor,Ahmedabad,West,PROD022,Wireless Mouse,Electronics,2,899,5,89.9,1708.1,Medium,4.7,Excellent,UPI
+1045,2026-03-27,2026,March,27,Friday,False,CUST019,Reyansh Jain,Jammu,North,PROD011,Machine Learning Basics,Books,1,999,0,0.0,999.0,Low,4.0,Good,Debit Card
+1077,2026-03-28,2026,March,28,Saturday,True,CUST019,Reyansh Jain,Pune,West,PROD006,Electric Kettle,Home & Kitchen,4,1499,5,299.8,5696.2,High,4.5,Excellent,Debit Card
+1074,2026-03-28,2026,March,28,Saturday,True,CUST004,Alina Shah,Lucknow,North,PROD001,Atomic Habits,Books,1,599,10,59.9,539.1,Low,5.0,Excellent,Net Banking
+1005,2026-03-30,2026,March,30,Monday,False,CUST017,Priya Menon,Jammu,North,PROD017,Smart Watch,Electronics,1,3299,5,164.95,3134.05,Medium,4.2,Good,UPI
+1020,2026-04-03,2026,April,3,Friday,False,CUST015,Mehak Bhat,Chennai,South,PROD013,Mixer Grinder,Home & Kitchen,1,2999,0,0.0,2999.0,Medium,4.1,Good,UPI
+1012,2026-04-12,2026,April,12,Sunday,True,CUST005,Aman Kumar,Chandigarh,North,PROD003,Cricket Bat,Sports,2,2499,10,499.8,4498.2,High,4.6,Excellent,Credit Card
+1092,2026-04-14,2026,April,14,Tuesday,False,CUST016,Nikhil Sood,Ahmedabad,West,PROD021,Wireless Headphones,Electronics,3,1499,0,0.0,4497.0,High,4.1,Good,Debit Card
+1063,2026-04-17,2026,April,17,Friday,False,CUST005,Aman Kumar,Chandigarh,North,PROD019,The Alchemist,Books,1,499,10,49.9,449.1,Low,4.8,Excellent,Credit Card
+1058,2026-04-18,2026,April,18,Saturday,True,CUST004,Alina Shah,Pune,West,PROD020,Water Bottle,Home & Kitchen,2,699,0,0.0,1398.0,Low,4.5,Excellent,Credit Card
+1003,2026-04-18,2026,April,18,Saturday,True,CUST022,Sara Ahmed,Chennai,South,PROD014,Power Bank,Electronics,2,1199,15,359.7,2038.3,Medium,4.6,Excellent,Cash on Delivery
+1028,2026-04-19,2026,April,19,Sunday,True,CUST021,Sana Malik,Chandigarh,North,PROD021,Wireless Headphones,Electronics,4,1499,5,299.8,5696.2,High,4.6,Excellent,UPI
+1056,2026-04-21,2026,April,21,Tuesday,False,CUST020,Rohan Mehta,Srinagar,North,PROD005,Dumbbell Set,Sports,2,1999,5,199.9,3798.1,Medium,5.0,Excellent,Debit Card
+1054,2026-04-22,2026,April,22,Wednesday,False,CUST003,Aisha Mir,Chennai,South,PROD002,Coffee Maker,Home & Kitchen,1,3499,15,524.85,2974.15,Medium,4.3,Good,Net Banking
+1060,2026-04-24,2026,April,24,Friday,False,CUST012,Karan Joshi,Pune,West,PROD005,Dumbbell Set,Sports,3,1999,10,599.7,5397.3,High,5.0,Excellent,Credit Card
+1008,2026-04-27,2026,April,27,Monday,False,CUST005,Aman Kumar,Jammu,North,PROD008,Hoodie,Clothing,4,1599,5,319.8,6076.2,High,4.3,Good,Credit Card
+1039,2026-04-28,2026,April,28,Tuesday,False,CUST023,Vivaan Kapoor,Chandigarh,North,PROD013,Mixer Grinder,Home & Kitchen,2,2999,5,299.9,5698.1,High,3.8,Average,UPI
+1051,2026-04-28,2026,April,28,Tuesday,False,CUST003,Aisha Mir,Bhubaneswar,East,PROD017,Smart Watch,Electronics,2,3299,0,0.0,6598.0,High,4.2,Good,Credit Card
+1065,2026-04-29,2026,April,29,Wednesday,False,CUST025,Zoya Khan,Kolkata,East,PROD015,Python Programming,Books,2,749,15,224.7,1273.3,Low,4.7,Excellent,Credit Card
+1076,2026-04-29,2026,April,29,Wednesday,False,CUST010,Ishita Gupta,Chennai,South,PROD021,Wireless Headphones,Electronics,4,1499,0,0.0,5996.0,High,3.5,Average,Debit Card
+1027,2026-05-02,2026,May,2,Saturday,True,CUST022,Sara Ahmed,Chandigarh,North,PROD007,Football,Sports,5,799,15,599.25,3395.75,Medium,4.6,Excellent,Net Banking
+1072,2026-05-03,2026,May,3,Sunday,True,CUST001,Aarav Sharma,Jaipur,North,PROD023,Yoga Mat,Sports,5,899,10,449.5,4045.5,High,4.3,Good,Debit Card
+1035,2026-05-03,2026,May,3,Sunday,True,CUST008,Dev Patel,Kochi,South,PROD002,Coffee Maker,Home & Kitchen,1,3499,15,524.85,2974.15,Medium,4.7,Excellent,Credit Card
+1068,2026-05-05,2026,May,5,Tuesday,False,CUST005,Aman Kumar,Ahmedabad,West,PROD006,Electric Kettle,Home & Kitchen,3,1499,15,674.55,3822.45,Medium,4.1,Good,Debit Card
+1044,2026-05-10,2026,May,10,Sunday,True,CUST009,Hiba Sheikh,Chennai,South,PROD018,T-Shirt,Clothing,2,799,5,79.9,1518.1,Medium,4.2,Good,UPI
+1026,2026-05-12,2026,May,12,Tuesday,False,CUST022,Sara Ahmed,Chandigarh,North,PROD021,Wireless Headphones,Electronics,3,1499,0,0.0,4497.0,High,4.2,Good,Net Banking
+1061,2026-05-12,2026,May,12,Tuesday,False,CUST004,Alina Shah,Bengaluru,South,PROD015,Python Programming,Books,1,749,5,37.45,711.55,Low,5.0,Excellent,Cash on Delivery
+1090,2026-05-13,2026,May,13,Wednesday,False,CUST002,Aditya Verma,Lucknow,North,PROD003,Cricket Bat,Sports,5,2499,0,0.0,12495.0,High,3.8,Average,Credit Card
+1022,2026-05-16,2026,May,16,Saturday,True,CUST017,Priya Menon,Delhi,North,PROD019,The Alchemist,Books,2,499,5,49.9,948.1,Low,4.5,Excellent,Credit Card
+1093,2026-05-16,2026,May,16,Saturday,True,CUST003,Aisha Mir,Hyderabad,South,PROD003,Cricket Bat,Sports,4,2499,15,1499.4,8496.6,High,4.5,Excellent,Cash on Delivery
+1075,2026-05-17,2026,May,17,Sunday,True,CUST001,Aarav Sharma,Kochi,South,PROD010,Jeans,Clothing,2,1899,15,569.7,3228.3,Medium,4.5,Excellent,Cash on Delivery
+1040,2026-05-18,2026,May,18,Monday,False,CUST002,Aditya Verma,Ahmedabad,West,PROD005,Dumbbell Set,Sports,1,1999,0,0.0,1999.0,Medium,4.7,Excellent,Debit Card
+1019,2026-05-19,2026,May,19,Tuesday,False,CUST019,Reyansh Jain,Chennai,South,PROD009,Jacket,Clothing,3,2499,0,0.0,7497.0,High,4.7,Excellent,UPI
+1067,2026-05-21,2026,May,21,Thursday,False,CUST012,Karan Joshi,Mumbai,West,PROD019,The Alchemist,Books,5,499,10,249.5,2245.5,Medium,4.0,Good,Net Banking
+1043,2026-05-22,2026,May,22,Friday,False,CUST011,Kabir Ali,Jaipur,North,PROD018,T-Shirt,Clothing,1,799,0,0.0,799.0,Low,4.2,Good,Debit Card
+1080,2026-05-25,2026,May,25,Monday,False,CUST002,Aditya Verma,Delhi,North,PROD009,Jacket,Clothing,4,2499,0,0.0,9996.0,High,4.6,Excellent,Debit Card
+1034,2026-05-29,2026,May,29,Friday,False,CUST014,Maryam Khan,Delhi,North,PROD018,T-Shirt,Clothing,2,799,0,0.0,1598.0,Medium,4.7,Excellent,UPI
+1036,2026-06-02,2026,June,2,Tuesday,False,CUST020,Rohan Mehta,Srinagar,North,PROD023,Yoga Mat,Sports,2,899,0,0.0,1798.0,Medium,5.0,Excellent,Credit Card
+1037,2026-06-02,2026,June,2,Tuesday,False,CUST025,Zoya Khan,Pune,West,PROD014,Power Bank,Electronics,2,1199,15,359.7,2038.3,Medium,4.8,Excellent,UPI
+1073,2026-06-04,2026,June,4,Thursday,False,CUST022,Sara Ahmed,Kolkata,East,PROD001,Atomic Habits,Books,5,599,15,449.25,2545.75,Medium,4.6,Excellent,Credit Card
+1009,2026-06-05,2026,June,5,Friday,False,CUST005,Aman Kumar,Mumbai,West,PROD006,Electric Kettle,Home & Kitchen,3,1499,0,0.0,4497.0,High,4.0,Good,Cash on Delivery
+1088,2026-06-06,2026,June,6,Saturday,True,CUST004,Alina Shah,Lucknow,North,PROD015,Python Programming,Books,4,749,15,449.4,2546.6,Medium,4.5,Excellent,Debit Card
+1086,2026-06-16,2026,June,16,Tuesday,False,CUST007,Arjun Nair,Kochi,South,PROD010,Jeans,Clothing,2,1899,15,569.7,3228.3,Medium,4.8,Excellent,Cash on Delivery
+1084,2026-06-19,2026,June,19,Friday,False,CUST003,Aisha Mir,Kolkata,East,PROD022,Wireless Mouse,Electronics,5,899,10,449.5,4045.5,High,3.8,Average,Cash on Delivery
+1066,2026-06-20,2026,June,20,Saturday,True,CUST008,Dev Patel,Jaipur,North,PROD017,Smart Watch,Electronics,2,3299,10,659.8,5938.2,High,4.7,Excellent,Cash on Delivery
+1042,2026-06-20,2026,June,20,Saturday,True,CUST013,Manya Rao,Kochi,South,PROD020,Water Bottle,Home & Kitchen,5,699,0,0.0,3495.0,Medium,4.2,Good,UPI
+1023,2026-06-21,2026,June,21,Sunday,True,CUST005,Aman Kumar,Jaipur,North,PROD007,Football,Sports,3,799,10,239.7,2157.3,Medium,4.3,Good,Net Banking
+1082,2026-06-23,2026,June,23,Tuesday,False,CUST018,Rahul Das,Jammu,North,PROD023,Yoga Mat,Sports,3,899,15,404.55,2292.45,Medium,4.5,Excellent,Credit Card
+1048,2026-06-24,2026,June,24,Wednesday,False,CUST022,Sara Ahmed,Lucknow,North,PROD002,Coffee Maker,Home & Kitchen,3,3499,0,0.0,10497.0,High,5.0,Excellent,UPI
+1015,2026-06-24,2026,June,24,Wednesday,False,CUST021,Sana Malik,Kolkata,East,PROD021,Wireless Headphones,Electronics,2,1499,0,0.0,2998.0,Medium,4.8,Excellent,UPI
+1083,2026-06-25,2026,June,25,Thursday,False,CUST017,Priya Menon,Jammu,North,PROD007,Football,Sports,1,799,5,39.95,759.05,Low,3.8,Average,Cash on Delivery
+1091,2026-06-26,2026,June,26,Friday,False,CUST009,Hiba Sheikh,Kochi,South,PROD001,Atomic Habits,Books,5,599,0,0.0,2995.0,Medium,5.0,Excellent,Net Banking
+1033,2026-06-28,2026,June,28,Sunday,True,CUST014,Maryam Khan,Pune,West,PROD013,Mixer Grinder,Home & Kitchen,3,2999,10,899.7,8097.3,High,4.7,Excellent,Net Banking
+1070,2026-06-30,2026,June,30,Tuesday,False,CUST002,Aditya Verma,Delhi,North,PROD009,Jacket,Clothing,4,2499,0,0.0,9996.0,High,3.8,Average,Net Banking

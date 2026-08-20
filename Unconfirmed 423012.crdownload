@@ -1,0 +1,24 @@
+Product_ID,Product,Category,Base_Unit_Price
+PROD001,Atomic Habits,Books,599
+PROD002,Coffee Maker,Home & Kitchen,3499
+PROD003,Cricket Bat,Sports,2499
+PROD004,Data Science Handbook,Books,899
+PROD005,Dumbbell Set,Sports,1999
+PROD006,Electric Kettle,Home & Kitchen,1499
+PROD007,Football,Sports,799
+PROD008,Hoodie,Clothing,1599
+PROD009,Jacket,Clothing,2499
+PROD010,Jeans,Clothing,1899
+PROD011,Machine Learning Basics,Books,999
+PROD012,Mechanical Keyboard,Electronics,2499
+PROD013,Mixer Grinder,Home & Kitchen,2999
+PROD014,Power Bank,Electronics,1199
+PROD015,Python Programming,Books,749
+PROD016,Running Shoes,Sports,2799
+PROD017,Smart Watch,Electronics,3299
+PROD018,T-Shirt,Clothing,799
+PROD019,The Alchemist,Books,499
+PROD020,Water Bottle,Home & Kitchen,699
+PROD021,Wireless Headphones,Electronics,1499
+PROD022,Wireless Mouse,Electronics,899
+PROD023,Yoga Mat,Sports,899
